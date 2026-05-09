@@ -1,4 +1,4 @@
-# Stock Market Trens Analysis
+# Stock Market Trends Analysis
 
 ## Overview
 This project analysis stock market trends using Python and Yahoo Finance data
