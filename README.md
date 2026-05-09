@@ -26,4 +26,4 @@ This project analysis stock market trends using Python and Yahoo Finance data
 Yahoo Finance API(yfinance)
 
 ## Output
-
+Stock Market Trend Anaqlysis(Imges of output))
